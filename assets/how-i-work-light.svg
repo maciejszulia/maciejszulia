@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 252" width="960" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" role="img" aria-label="I write the requirements, AI agents write the code, and I accept the result on tests. Each tool in the lower row is a public repository that covers one stage.">
+<rect width="960" height="252" fill="#ffffff"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#111111"/></marker></defs>
+<text x="16" y="32" font-size="15" font-weight="bold" fill="#111111">I write the requirements, AI agents write the code, and I accept the result on tests.</text>
+<text x="16" y="53" font-size="15" font-weight="bold" fill="#111111">Each tool in the lower row is a public repository that covers one stage.</text>
+<polyline points="182.4,105.5 206.4,105.5" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="372.8,105.5 396.8,105.5" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="563.2,105.5 587.2,105.5" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="753.6,105.5 777.6,105.5" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="99.2,139 99.2,169" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="289.6,139 289.6,169" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="480,139 480,169" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="670.4,139 670.4,169" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="16" y="72" width="166.4" height="67" fill="#f2f2f2" stroke="#111111" stroke-width="1.5"/>
+<text x="24" y="93" fill="#111111" font-weight="bold">Requirements</text>
+<text x="24" y="110" fill="#111111">I write them in</text>
+<text x="24" y="127" fill="#111111">controlled language</text>
+<rect x="206.4" y="72" width="166.4" height="67" fill="#f2f2f2" stroke="#111111" stroke-width="1.5"/>
+<text x="214.4" y="93" fill="#111111" font-weight="bold">Lead session</text>
+<text x="214.4" y="110" fill="#111111">plans the work,</text>
+<text x="214.4" y="127" fill="#111111">reviews the result</text>
+<rect x="396.8" y="72" width="166.4" height="67" fill="#f2f2f2" stroke="#111111" stroke-width="1.5"/>
+<text x="404.8" y="93" fill="#111111" font-weight="bold">Second session</text>
+<text x="404.8" y="110" fill="#111111">measures and</text>
+<text x="404.8" y="127" fill="#111111">writes the code</text>
+<rect x="587.2" y="72" width="166.4" height="67" fill="#f2f2f2" stroke="#111111" stroke-width="1.5"/>
+<text x="595.2" y="93" fill="#111111" font-weight="bold">Tests</text>
+<text x="595.2" y="110" fill="#111111">I accept the result</text>
+<text x="595.2" y="127" fill="#111111">only on tests</text>
+<rect x="777.6" y="72" width="166.4" height="67" fill="#f2f2f2" stroke="#111111" stroke-width="1.5"/>
+<text x="785.6" y="93" fill="#111111" font-weight="bold">Production</text>
+<text x="785.6" y="110" fill="#111111">booking website,</text>
+<text x="785.6" y="127" fill="#111111">reception panel</text>
+<rect x="16" y="169" width="166.4" height="67" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="24" y="190" fill="#c8102e" font-weight="bold">PK and CE</text>
+<text x="24" y="207" fill="#111111">one meaning</text>
+<text x="24" y="224" fill="#111111">per sentence</text>
+<rect x="206.4" y="169" width="166.4" height="67" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="214.4" y="190" fill="#c8102e" font-weight="bold">claude-code-skills</text>
+<text x="214.4" y="207" fill="#111111">memory, drift check,</text>
+<text x="214.4" y="224" fill="#111111">lead handoff</text>
+<rect x="396.8" y="169" width="166.4" height="67" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="404.8" y="190" fill="#c8102e" font-weight="bold">tractatus-skills</text>
+<text x="404.8" y="207" fill="#111111">what must be true</text>
+<text x="404.8" y="224" fill="#111111">before "done"</text>
+<rect x="587.2" y="169" width="166.4" height="67" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="595.2" y="190" fill="#c8102e" font-weight="bold">pullrequest-sandbox</text>
+<text x="595.2" y="207" fill="#111111">untrusted code in</text>
+<text x="595.2" y="224" fill="#111111">Docker, no network</text>
+</svg>

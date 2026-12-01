@@ -10,29 +10,53 @@ Small-scale farmer & agritourism host.
 
 English | [Polski](README.pl.md)
 
+**2** systems in production | **2,268** commits in them since July 2026 | **55** public repositories<br>
+<sub>Measured on 2026-12-01.</sub>
+
 </div>
-
-## What I build
-
-- **[agrocamping.eu](https://www.agrocamping.eu/)**: a booking website in 3 languages with its own API and payments. A working accommodation business takes its bookings here. [How it works](case-studies/agrocamping-website.md)
-- **Reception panel**: the system the front desk works in: bookings, mail, WhatsApp, financial records. [How it works](case-studies/agrocamping-reception.md)
-- **[polszczyzna-kontrolowana](https://github.com/maciejszulia/polszczyzna-kontrolowana)**: 32 rules that leave each Polish sentence one meaning, with a linter and a Claude skill.
-- **[claude-code-skills](https://github.com/maciejszulia/claude-code-skills)**: the skills and hooks that keep my AI agents in check.
-- **[neurophify](https://github.com/maciejszulia/neurophify)**: a knowledge graph in 3D, shaped like a brain.
-- **[millennium-models](https://github.com/maciejszulia/millennium-models)**: minimal models of the 7 Millennium Prize problems.
-
-The code of the first 2 systems is private. I show it live, to a person.
-
-## Developer tools and technical writing
-
-- **[pullrequest-sandbox](https://github.com/maciejszulia/pullrequest-sandbox)**: runs untrusted repository code and tests open pull requests merged with `main`, in Docker containers with no network. [Case study: 1,667 pull requests in one sweep](case-studies/leonida-merge-sweep.md) | [time, energy and money saved (Polish)](case-studies/leonida-oszczednosci.pl.md)
-- **[controlled-english](https://github.com/maciejszulia/controlled-english)**: Controlled English (CE), rules that leave each English sentence one meaning, for specs, pull requests and agent briefs; a Claude skill.
-- **[tractatus-skills](https://github.com/maciejszulia/tractatus-skills)**: Claude Code skills that list what has to be true before an agent starts and before it reports "done".
-- **Open source**: pull requests, reviews with steps to reproduce and a tool proposal in [ItsNotRexed/Leonida](https://github.com/ItsNotRexed/Leonida), a repository with 4,188 open pull requests (2026-11-23).
 
 ## How I work
 
-I write the requirements, AI agents write the code, and I accept the result on tests. Two agent sessions work as a pair: one plans and reviews, the other measures and writes code. The first 2 systems: over 2,000 commits since July 2026.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/how-i-work-dark.svg">
+    <img src="assets/how-i-work-light.svg" alt="Diagram. Top row, left to right: requirements, lead session, second session, tests, production. Under the first four stages stand four public tools: PK and CE, claude-code-skills, tractatus-skills, pullrequest-sandbox." width="830">
+  </picture>
+</p>
+
+Two agent sessions work as a pair: one plans and reviews, the other measures and writes code.
+
+## In production
+
+- **[agrocamping.eu](https://www.agrocamping.eu/)**: a booking website in 3 languages with its own API and payments. A working accommodation business takes its bookings here. [How it works](case-studies/agrocamping-website.md)
+- **Reception panel**: the system the front desk works in: bookings, mail, WhatsApp, financial records. [How it works](case-studies/agrocamping-reception.md)
+
+The code of these 2 systems is private. I show it live, to a person.
+
+## Public work
+
+| Area | Repository | What it does |
+|---|---|---|
+| Controlled languages | [polszczyzna-kontrolowana](https://github.com/maciejszulia/polszczyzna-kontrolowana) | 32 rules that leave each Polish sentence one meaning, with a linter and a Claude skill. |
+| | [controlled-english](https://github.com/maciejszulia/controlled-english) | Controlled English (CE): rules that leave each English sentence one meaning, for specs, pull requests and agent briefs; a Claude skill. |
+| | [pk-rewriter](https://github.com/maciejszulia/pk-rewriter) | Local Qwen models rewrite Polish instructions into Controlled Polish; a linter checks each result. |
+| AI agents | [claude-code-skills](https://github.com/maciejszulia/claude-code-skills) | Nine skills and the hooks that keep my AI agents in check. |
+| | [tractatus-skills](https://github.com/maciejszulia/tractatus-skills) | Skills that list what has to be true before an agent starts and before it reports "done". |
+| | [rag-agrocamping](https://github.com/maciejszulia/rag-agrocamping) | Local document search (RAG) over Markdown files: TF-IDF vectors, no network, no ML model. |
+| Developer tools | [pullrequest-sandbox](https://github.com/maciejszulia/pullrequest-sandbox) | Runs untrusted repository code and tests open pull requests merged with `main`, in Docker containers with no network. |
+| | [agro-kubernetes](https://github.com/maciejszulia/agro-kubernetes) | Kubernetes lab on two unrooted Xperia XA2 phones, with a measured status. |
+| | [dwm-bar-scripts](https://github.com/maciejszulia/dwm-bar-scripts) | Status bar scripts of my dwm desktop: weather alerts, CPU, GPU, AI usage limits. |
+| Mathematics and graphs | [millennium-models](https://github.com/maciejszulia/millennium-models) | Minimal models of the 7 Millennium Prize problems. |
+| | [neurophify](https://github.com/maciejszulia/neurophify) | A knowledge graph in 3D, shaped like a brain. |
+| Game modding | [ghostfence](https://github.com/maciejszulia/ghostfence) | A Brutal Morrowind fork on OpenMW (C++, Lua): Stalker-style A-Life and Red Mountain blight emissions. |
+
+Every repository, service and tool: [details](details.md).
+
+## Open source
+
+- **[blocksnetwork/blocks-sdk](https://github.com/blocksnetwork/blocks-sdk)**: 2 documentation pull requests ([#52](https://github.com/blocksnetwork/blocks-sdk/pull/52), [#54](https://github.com/blocksnetwork/blocks-sdk/pull/54)) and 2 bug reports ([#53](https://github.com/blocksnetwork/blocks-sdk/issues/53), [#55](https://github.com/blocksnetwork/blocks-sdk/issues/55)).
+- **[incident201/brutal-morrowind](https://github.com/incident201/brutal-morrowind)**: 3 feature proposals ([#17](https://github.com/incident201/brutal-morrowind/issues/17), [#18](https://github.com/incident201/brutal-morrowind/issues/18), [#19](https://github.com/incident201/brutal-morrowind/issues/19)); ghostfence is my fork of this project.
+- **Leonida**: pull requests, reviews with steps to reproduce and a tool proposal in a repository with 4,188 open pull requests (2026-11-23). [Case study: 1,667 pull requests in one sweep](case-studies/leonida-merge-sweep.md) | [time, energy and money saved (Polish)](case-studies/leonida-oszczednosci.pl.md). The repository is no longer public (2026-12-01).
 
 ## Code written by hand (university, 2020–2024)
 

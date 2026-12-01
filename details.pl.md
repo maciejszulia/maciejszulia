@@ -8,9 +8,10 @@ Pełne listy do krótkiego README profilu.
 
 | Repozytorium | Co zawiera | Technologie |
 |---|---|---|
-| [claude-code-skills](https://github.com/maciejszulia/claude-code-skills)<br>[![CI](https://github.com/maciejszulia/claude-code-skills/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/claude-code-skills/actions/workflows/ci.yml) | 8 skilli dla Claude Code: pamięć sesji w Markdownie, przeładowanie reguł, zespół subagentów, zlecenie dla workera Codex, drift check, handoff lidera, reguły README, PK. Każdy skill ma diagram. | Markdown, Python. |
+| [claude-code-skills](https://github.com/maciejszulia/claude-code-skills)<br>[![CI](https://github.com/maciejszulia/claude-code-skills/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/claude-code-skills/actions/workflows/ci.yml) | 9 skilli dla Claude Code, z diagramami: pamięć sesji w Markdownie, przeładowanie reguł, zespół subagentów, zlecenie dla workera Codex, drift check, handoff lidera, reguły README, PK oraz wskazanie następnego domknięcia otwartej pracy. | Markdown, Python. |
 | [job-search-agent](https://github.com/maciejszulia/job-search-agent)<br>[![CI](https://github.com/maciejszulia/job-search-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/job-search-agent/actions/workflows/ci.yml) | Narzędzia i metoda szukania pracy z agentem AI: zbieranie ofert, dla każdej oferty 1 CV i 1 wiadomość, ledger zgłoszeń, statystyki bez nazw. Dokumentacja jest w PK. | Python. |
 | [pk-rewriter](https://github.com/maciejszulia/pk-rewriter)<br>[![CI](https://github.com/maciejszulia/pk-rewriter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/pk-rewriter/actions/workflows/ci.yml) | Lokalne modele Qwen przepisują polskie instrukcje na PK. Linter pklint sprawdza każdy wynik. Repo zawiera ewaluację modeli, adapter LoRA trenowany na procesorze i serwer MCP. | Python, Ollama. |
+| [rag-agrocamping](https://github.com/maciejszulia/rag-agrocamping) | Lokalne wyszukiwanie w dokumentach (RAG) projektu AgroCamping: system dzieli dokumenty Markdown na fragmenty i znajduje fragment pasujący do pytania po wektorach TF-IDF. Bez sieci i bez modelu ML. | Python, NumPy. |
 | [polszczyzna-kontrolowana](https://github.com/maciejszulia/polszczyzna-kontrolowana)<br>[![CI](https://github.com/maciejszulia/polszczyzna-kontrolowana/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/polszczyzna-kontrolowana/actions/workflows/ci.yml) | Polszczyzna Kontrolowana (PK): 32 numerowane reguły, po których zdanie ma jedno znaczenie. Zbiór reguł, skill dla Claude i praca z pomiarami. | Python, LaTeX. |
 | [neurophify](https://github.com/maciejszulia/neurophify)<br>[![CI](https://github.com/maciejszulia/neurophify/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/neurophify/actions/workflows/ci.yml) | Graf wiedzy w 3D w kształcie mózgu. Program czyta plik graph.json z graphify albo katalog notatek w Markdownie. Program zapisuje interaktywną stronę, obracający się rysunek SVG i model STL do README. Repo ma wydanie w wersji 1.3.0, obraz kontenera i [demo na żywo](https://maciejszulia.github.io/neurophify/). | Python, 3d-force-graph. |
 | [tractatus-skills](https://github.com/maciejszulia/tractatus-skills) | Dwa skille na podstawie „Traktatu” Wittgensteina: warunki prawdziwości prośby i tabela prawdy dla twierdzenia. | Markdown. |
@@ -25,6 +26,7 @@ Pełne listy do krótkiego README profilu.
 |---|---|---|
 | [rogalddl-scraper](https://github.com/maciejszulia/rogalddl-scraper)<br>[![CI](https://github.com/maciejszulia/rogalddl-scraper/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/rogalddl-scraper/actions/workflows/ci.yml) | CLI w Node.js, które buduje lokalny katalog metadanych. Bez zależności npm, 75 testów offline dla sprawdzonej wersji, odzyskiwanie po przerwanym zapisie. | Node.js. |
 | [agro-kubernetes](https://github.com/maciejszulia/agro-kubernetes)<br>[![CI](https://github.com/maciejszulia/agro-kubernetes/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/agro-kubernetes/actions/workflows/ci.yml) | Laboratorium Kubernetes na 2 telefonach Xperia bez roota: gość QEMU w Termuxie, zmierzony stan, K3s zablokowany przez brak 3 opcji jądra. 28 testów. | Python, Bash, QEMU, K3s. |
+| [ghostfence](https://github.com/maciejszulia/ghostfence) | Fork Brutal Morrowind na OpenMW: A-Life w stylu Stalkera i emisje zarazy z Czerwonej Góry. | C++, Lua. |
 | [dwm](https://github.com/maciejszulia/dwm), [dwmblocks](https://github.com/maciejszulia/dwmblocks), [dwm-bar-scripts](https://github.com/maciejszulia/dwm-bar-scripts), [st](https://github.com/maciejszulia/st)<br>[![dwm CI](https://github.com/maciejszulia/dwm/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/maciejszulia/dwm/actions/workflows/ci.yml) [![dwm-bar-scripts CI](https://github.com/maciejszulia/dwm-bar-scripts/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/dwm-bar-scripts/actions/workflows/ci.yml) | Mój pulpit X11: forki suckless dwm w wersji 6.8 i st w wersji 0.9.3. Klikalny zwijany pasek stanu i skrypty paska (alerty pogodowe, CPU, GPU, limity AI). | C, Shell. |
 
 ### Matematyka
@@ -96,21 +98,21 @@ Stacja robocza:
 
 ## Języki
 
-Udział języków w kodzie 67 moich repozytoriów na GitHubie (24 publiczne, 43 prywatne). Pomiar: GitHub Linguist, bajty kodu, 2026-11-16.
+Udział języków w kodzie 81 moich repozytoriów na GitHubie (55 publicznych, 26 prywatnych). Pomiar: GitHub Linguist, bajty kodu, 2026-12-01.
 
 | Język | Udział | Zastosowanie |
 |---|---|---|
-| Jupyter Notebook | 30,9 % | Zajęcia na studiach. Notebook zapisuje wyniki, więc liczba bajtów zawyża ilość kodu. |
-| HTML | 29,3 % | Dokumenty generowane: CV i raporty projektu szukania pracy, strony panelu recepcji. |
-| TypeScript | 12,7 % | Panel recepcji AgroCamping (Astro, Express, Prisma) oraz serwis rezerwacji (Next.js, React). |
-| JavaScript | 10,5 % | API rezerwacji w Node.js, skrypty serwisu oraz CLI rogalddl-scraper. |
-| Python | 8,7 % | Narzędzia i badania: linter Polszczyzny Kontrolowanej, pk-rewriter, neurophify, hooki i nadzór agentów AI, modele matematyczne, model gospodarstwa, kolektory ofert pracy. |
+| Jupyter Notebook | 30,1 % | Zajęcia na studiach. Notebook zapisuje wyniki, więc liczba bajtów zawyża ilość kodu. |
+| HTML | 29,7 % | Dokumenty generowane: CV i raporty projektu szukania pracy, strony panelu recepcji. |
+| TypeScript | 12,4 % | Panel recepcji AgroCamping (Astro, Express, Prisma) oraz serwis rezerwacji (Next.js, React). |
+| JavaScript | 10,2 % | API rezerwacji w Node.js, skrypty serwisu oraz CLI rogalddl-scraper. |
+| Python | 9,7 % | Narzędzia i badania: linter Polszczyzny Kontrolowanej, pk-rewriter, neurophify, hooki i nadzór agentów AI, modele matematyczne, model gospodarstwa, kolektory ofert pracy. |
 | Astro | 2,5 % | Frontend panelu recepcji. |
-| Shell | 1,9 % | Operacje: deploy, kopie zapasowe, usługi runit, skrypty paska statusu. |
+| Shell | 2,0 % | Operacje: deploy, kopie zapasowe, usługi runit, skrypty paska statusu. |
 | C | 1,2 % | dwm oraz st: kod suckless z moimi patchami. |
 | TeX | 0,8 % | Prace: Polszczyzna Kontrolowana, arytmetyki generowane funkcją, tpfas. |
 | CSS, SCSS | 0,8 % | Style serwisu, panelu recepcji oraz strony CV. |
 
-Pozostałe 0,6 % to Java oraz Prolog (zajęcia na studiach), MATLAB oraz Lean (repozytoria matematyczne), PL/pgSQL (baza projektu gospodarstwa), Mermaid, Roff, Makefile oraz Dockerfile.
+Pozostałe 0,6 % to Java oraz Prolog (zajęcia na studiach), MATLAB oraz Lean (repozytoria matematyczne), PL/pgSQL (baza projektu gospodarstwa), Mermaid, Roff, Makefile, Dockerfile, Handlebars, Vim Snippet oraz Perl.
 
-Pomiar pomija 2 forki oraz 1 prywatne repozytorium ze studiów, które zawiera wgrane środowisko Pythona (37,6 MB kodu Pythona). Z tym repozytorium udział Pythona wynosi 61,4 %.
+Pomiar pomija 4 forki, 1 prywatną kopię repozytorium cudzego projektu oraz 1 repozytorium ze studiów, które zawiera wgrane środowisko Pythona (37,6 MB kodu Pythona). Z tym repozytorium ze studiów udział Pythona wynosi 61,2 %.

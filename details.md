@@ -8,9 +8,10 @@ Full lists behind the short profile README.
 
 | Repository | What it is | Made with |
 |---|---|---|
-| [claude-code-skills](https://github.com/maciejszulia/claude-code-skills)<br>[![CI](https://github.com/maciejszulia/claude-code-skills/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/claude-code-skills/actions/workflows/ci.yml) | Eight skills for Claude Code, each with a diagram: session memory in Markdown, reload of rules, subagent team, delivery to a Codex worker, drift check, lead handoff, README rules, PK. | Markdown, Python |
+| [claude-code-skills](https://github.com/maciejszulia/claude-code-skills)<br>[![CI](https://github.com/maciejszulia/claude-code-skills/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/claude-code-skills/actions/workflows/ci.yml) | Nine skills for Claude Code, with diagrams: session memory in Markdown, reload of rules, subagent team, delivery to a Codex worker, drift check, lead handoff, README rules, PK, and a check that names the next closing action for open work. | Markdown, Python |
 | [job-search-agent](https://github.com/maciejszulia/job-search-agent)<br>[![CI](https://github.com/maciejszulia/job-search-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/job-search-agent/actions/workflows/ci.yml) | Tools and method for a job search run with an AI agent: offer collectors, a CV and a message per offer, an application ledger and statistics without names. Docs in Controlled Polish. | Python |
 | [pk-rewriter](https://github.com/maciejszulia/pk-rewriter)<br>[![CI](https://github.com/maciejszulia/pk-rewriter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/pk-rewriter/actions/workflows/ci.yml) | Local Qwen models rewrite Polish instructions into Controlled Polish (PK); pklint checks each result. Evaluation, CPU LoRA, MCP server. | Python, Ollama |
+| [rag-agrocamping](https://github.com/maciejszulia/rag-agrocamping) | Local document search (RAG) for the AgroCamping project: splits Markdown documents into fragments and finds the fragment that matches a question by TF-IDF vectors. No network, no ML model. | Python, NumPy |
 | [polszczyzna-kontrolowana](https://github.com/maciejszulia/polszczyzna-kontrolowana)<br>[![CI](https://github.com/maciejszulia/polszczyzna-kontrolowana/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/polszczyzna-kontrolowana/actions/workflows/ci.yml) | Controlled Polish (PK): 32 numbered rules that leave each sentence one meaning. A rule set, a Claude skill and a paper with measurements. | Python, LaTeX |
 | [neurophify](https://github.com/maciejszulia/neurophify)<br>[![CI](https://github.com/maciejszulia/neurophify/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/neurophify/actions/workflows/ci.yml) | Knowledge graph in 3D, shaped like a brain: reads graphify graph.json or a Markdown folder and writes an interactive page, a turning SVG and an STL model for a README. Release v1.3.0, container image, [live demo](https://maciejszulia.github.io/neurophify/). | Python, 3d-force-graph |
 | [tractatus-skills](https://github.com/maciejszulia/tractatus-skills) | Two skills after Wittgenstein's Tractatus: truth-conditions of a request and a truth table for a claim. | Markdown |
@@ -25,6 +26,7 @@ Full lists behind the short profile README.
 |---|---|---|
 | [rogalddl-scraper](https://github.com/maciejszulia/rogalddl-scraper)<br>[![CI](https://github.com/maciejszulia/rogalddl-scraper/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/rogalddl-scraper/actions/workflows/ci.yml) | Node.js CLI that builds a local metadata catalogue. No npm dependencies, 75 offline tests at the audited snapshot, recovery from interrupted writes. | Node.js |
 | [agro-kubernetes](https://github.com/maciejszulia/agro-kubernetes)<br>[![CI](https://github.com/maciejszulia/agro-kubernetes/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/agro-kubernetes/actions/workflows/ci.yml) | Kubernetes lab on two unrooted Xperia phones: a QEMU guest in Termux, a measured status, K3s blocked by 3 missing kernel options. 28 tests. | Python, Bash, QEMU, K3s |
+| [ghostfence](https://github.com/maciejszulia/ghostfence) | Fork of Brutal Morrowind on OpenMW: Stalker-style A-Life and Red Mountain blight emissions. | C++, Lua |
 | [dwm](https://github.com/maciejszulia/dwm), [dwmblocks](https://github.com/maciejszulia/dwmblocks), [dwm-bar-scripts](https://github.com/maciejszulia/dwm-bar-scripts), [st](https://github.com/maciejszulia/st)<br>[![dwm CI](https://github.com/maciejszulia/dwm/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/maciejszulia/dwm/actions/workflows/ci.yml) [![dwm-bar-scripts CI](https://github.com/maciejszulia/dwm-bar-scripts/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/maciejszulia/dwm-bar-scripts/actions/workflows/ci.yml) | My X11 desktop: forks of suckless dwm 6.8 and st 0.9.3, a clickable folding status bar and its scripts (weather alerts, CPU, GPU, AI usage limits). | C, Shell |
 
 ### Mathematics
@@ -96,21 +98,21 @@ Workstation:
 
 ## Languages
 
-Share of code by language in my 67 repositories on GitHub (24 public, 43 private), measured on 2026-11-16 with GitHub Linguist, in bytes of code.
+Share of code by language in my 81 repositories on GitHub (55 public, 26 private), measured on 2026-12-01 with GitHub Linguist, in bytes of code.
 
 | Language | Share | What I use it for |
 |---|---|---|
-| Jupyter Notebook | 30.9 % | University coursework. Notebooks store their outputs, so the byte count overstates the code. |
-| HTML | 29.3 % | Generated documents: CVs and reports of the job-search project, pages of the reception panel. |
-| TypeScript | 12.7 % | The AgroCamping reception panel (Astro, Express, Prisma) and the booking website (Next.js, React). |
-| JavaScript | 10.5 % | The booking API in Node.js, website scripts and the rogalddl-scraper CLI. |
-| Python | 8.7 % | Tools and research: the Controlled Polish linter and pk-rewriter, neurophify, hooks and supervision of AI agents, mathematical models, a farm design model, job-offer collectors. |
+| Jupyter Notebook | 30.1 % | University coursework. Notebooks store their outputs, so the byte count overstates the code. |
+| HTML | 29.7 % | Generated documents: CVs and reports of the job-search project, pages of the reception panel. |
+| TypeScript | 12.4 % | The AgroCamping reception panel (Astro, Express, Prisma) and the booking website (Next.js, React). |
+| JavaScript | 10.2 % | The booking API in Node.js, website scripts and the rogalddl-scraper CLI. |
+| Python | 9.7 % | Tools and research: the Controlled Polish linter and pk-rewriter, neurophify, hooks and supervision of AI agents, mathematical models, a farm design model, job-offer collectors. |
 | Astro | 2.5 % | Front end of the reception panel. |
-| Shell | 1.9 % | Operations: deploys, backups, runit services, status-bar scripts. |
+| Shell | 2.0 % | Operations: deploys, backups, runit services, status-bar scripts. |
 | C | 1.2 % | dwm and st: suckless code with my patches. |
 | TeX | 0.8 % | Papers: Controlled Polish, function-generated arithmetics, tpfas. |
 | CSS, SCSS | 0.8 % | Styles of the website, the reception panel and the CV page. |
 
-The remaining 0.6 % is Java and Prolog (coursework), MATLAB and Lean (the mathematics repositories), PL/pgSQL (the farm design database), Mermaid, Roff, Makefile and Dockerfile.
+The remaining 0.6 % is Java and Prolog (coursework), MATLAB and Lean (the mathematics repositories), PL/pgSQL (the farm design database), Mermaid, Roff, Makefile, Dockerfile, Handlebars, Vim Snippet and Perl.
 
-Not counted: 2 forks and 1 private coursework repository with a committed Python environment (37.6 MB of Python). With that repository Python would reach 61.4 %.
+Not counted: 4 forks, 1 private copy of another project's repository and 1 coursework repository with a committed Python environment (37.6 MB of Python). With that coursework repository Python would reach 61.2 %.
