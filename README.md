@@ -4,8 +4,8 @@
 
 **Mid-level Full-Stack Developer & AI Engineer**
 
-Data engineering, metaprogramming tools, work automation & AI agents.<br>
-Information systems, web applications & APIs.<br>
+Agentic engineering: requirements, agent orchestration, acceptance on tests.<br>
+Production web systems & APIs. Developer tools and controlled languages for AI agents.<br>
 Small-scale farmer & agritourism host.
 
 English | [Polski](README.pl.md)
@@ -42,7 +42,7 @@ The code of these 2 systems is private. I show it live, to a person.
 | | [pk-rewriter](https://github.com/maciejszulia/pk-rewriter) | Local Qwen models rewrite Polish instructions into Controlled Polish; a linter checks each result. |
 | AI agents | [claude-code-skills](https://github.com/maciejszulia/claude-code-skills) | Nine skills and the hooks that keep my AI agents in check. |
 | | [tractatus-skills](https://github.com/maciejszulia/tractatus-skills) | Skills that list what has to be true before an agent starts and before it reports "done". |
-| | [rag-agrocamping](https://github.com/maciejszulia/rag-agrocamping) | Local document search (RAG) over Markdown files: TF-IDF vectors, no network, no ML model. |
+| | [rag-agrocamping](https://github.com/maciejszulia/rag-agrocamping) | Local document search (RAG) over Markdown files with TF-IDF vectors; runs fully offline. |
 | Developer tools | [pullrequest-sandbox](https://github.com/maciejszulia/pullrequest-sandbox) | Runs untrusted repository code and tests open pull requests merged with `main`, in Docker containers with no network. |
 | | [agro-kubernetes](https://github.com/maciejszulia/agro-kubernetes) | Kubernetes lab on two unrooted Xperia XA2 phones, with a measured status. |
 | | [dwm-bar-scripts](https://github.com/maciejszulia/dwm-bar-scripts) | Status bar scripts of my dwm desktop: weather alerts, CPU, GPU, AI usage limits. |
@@ -55,8 +55,8 @@ Every repository, service and tool: [details](details.md).
 ## Open source
 
 - **[blocksnetwork/blocks-sdk](https://github.com/blocksnetwork/blocks-sdk)**: 2 documentation pull requests ([#52](https://github.com/blocksnetwork/blocks-sdk/pull/52), [#54](https://github.com/blocksnetwork/blocks-sdk/pull/54)) and 2 bug reports ([#53](https://github.com/blocksnetwork/blocks-sdk/issues/53), [#55](https://github.com/blocksnetwork/blocks-sdk/issues/55)).
-- **[incident201/brutal-morrowind](https://github.com/incident201/brutal-morrowind)**: 3 feature proposals ([#17](https://github.com/incident201/brutal-morrowind/issues/17), [#18](https://github.com/incident201/brutal-morrowind/issues/18), [#19](https://github.com/incident201/brutal-morrowind/issues/19)); ghostfence is my fork of this project.
-- **Leonida**: pull requests, reviews with steps to reproduce and a tool proposal in a repository with 4,188 open pull requests (2026-11-23). [Case study: 1,667 pull requests in one sweep](case-studies/leonida-merge-sweep.md) | [time, energy and money saved (Polish)](case-studies/leonida-oszczednosci.pl.md). The repository is no longer public (2026-12-01).
+- **[incident201/brutal-morrowind](https://github.com/incident201/brutal-morrowind)**: [#17](https://github.com/incident201/brutal-morrowind/issues/17), [#18](https://github.com/incident201/brutal-morrowind/issues/18), [#19](https://github.com/incident201/brutal-morrowind/issues/19); ghostfence is my fork of this project.
+- **Leonida**: pull requests, reviews with steps to reproduce and a tool proposal in a repository with 4,188 open pull requests (2026-11-23). [Case study: 1,667 pull requests in one sweep](case-studies/leonida-merge-sweep.md) | [time, energy and money saved (Polish)](case-studies/leonida-oszczednosci.pl.md).
 
 ## Code written by hand (university, 2020–2024)
 

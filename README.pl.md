@@ -4,8 +4,8 @@
 
 **Full-stack developer poziomu mid i inżynier AI**
 
-Systemy informacyjne, aplikacje webowe i API.<br>
-Narzędzia metaprogramistyczne; automatyzacja pracy z agentami AI.
+Agentic engineering: wymagania, koordynacja agentów AI, odbiór na testach.<br>
+Systemy webowe i API w produkcji. Narzędzia dla programistów i języki kontrolowane dla agentów AI.
 
 [English](README.md) | Polski
 
@@ -41,7 +41,7 @@ Kod tych 2 systemów jest prywatny. Pokazuję go na żywo, człowiekowi.
 | | [pk-rewriter](https://github.com/maciejszulia/pk-rewriter) | Lokalne modele Qwen przepisują polskie instrukcje na Polszczyznę Kontrolowaną; linter sprawdza każdy wynik. |
 | Agenci AI | [claude-code-skills](https://github.com/maciejszulia/claude-code-skills) | 9 skilli i hooki, które pilnują moich agentów AI. |
 | | [tractatus-skills](https://github.com/maciejszulia/tractatus-skills) | Skille, które wypisują, co musi być prawdą, zanim agent zacznie pracę i zanim zgłosi „zrobione”. |
-| | [rag-agrocamping](https://github.com/maciejszulia/rag-agrocamping) | Lokalne wyszukiwanie w dokumentach (RAG) w plikach Markdown: wektory TF-IDF, bez sieci i bez modelu ML. |
+| | [rag-agrocamping](https://github.com/maciejszulia/rag-agrocamping) | Lokalne wyszukiwanie w dokumentach (RAG) w plikach Markdown na wektorach TF-IDF; działa w pełni offline. |
 | Narzędzia dla programistów | [pullrequest-sandbox](https://github.com/maciejszulia/pullrequest-sandbox) | Uruchamia kod niezaufanego repozytorium i testuje otwarte pull requesty scalone z `main`, w kontenerach Docker bez sieci. |
 | | [agro-kubernetes](https://github.com/maciejszulia/agro-kubernetes) | Laboratorium Kubernetes na 2 telefonach Xperia XA2 bez roota, ze zmierzonym stanem. |
 | | [dwm-bar-scripts](https://github.com/maciejszulia/dwm-bar-scripts) | Skrypty paska stanu mojego pulpitu dwm: alerty pogodowe, CPU, GPU, limity użycia AI. |
@@ -54,8 +54,8 @@ Każde repozytorium, usługa i narzędzie: [szczegóły](details.pl.md).
 ## Open source
 
 - **[blocksnetwork/blocks-sdk](https://github.com/blocksnetwork/blocks-sdk)**: 2 pull requesty do dokumentacji ([#52](https://github.com/blocksnetwork/blocks-sdk/pull/52), [#54](https://github.com/blocksnetwork/blocks-sdk/pull/54)) i 2 zgłoszenia błędów ([#53](https://github.com/blocksnetwork/blocks-sdk/issues/53), [#55](https://github.com/blocksnetwork/blocks-sdk/issues/55)).
-- **[incident201/brutal-morrowind](https://github.com/incident201/brutal-morrowind)**: 3 propozycje funkcji ([#17](https://github.com/incident201/brutal-morrowind/issues/17), [#18](https://github.com/incident201/brutal-morrowind/issues/18), [#19](https://github.com/incident201/brutal-morrowind/issues/19)); ghostfence to mój fork tego projektu.
-- **Leonida**: pull requesty, review z krokami do odtworzenia i propozycja narzędzi w repozytorium z 4188 otwartymi pull requestami (2026-11-23). [Opis przypadku: 1667 pull requestów w 1 przebiegu](case-studies/leonida-merge-sweep.md) (po angielsku) | [ile czasu, energii i pieniędzy oszczędza](case-studies/leonida-oszczednosci.pl.md). Repozytorium nie jest już publiczne (2026-12-01).
+- **[incident201/brutal-morrowind](https://github.com/incident201/brutal-morrowind)**: [#17](https://github.com/incident201/brutal-morrowind/issues/17), [#18](https://github.com/incident201/brutal-morrowind/issues/18), [#19](https://github.com/incident201/brutal-morrowind/issues/19); ghostfence to mój fork tego projektu.
+- **Leonida**: pull requesty, review z krokami do odtworzenia i propozycja narzędzi w repozytorium z 4188 otwartymi pull requestami (2026-11-23). [Opis przypadku: 1667 pull requestów w 1 przebiegu](case-studies/leonida-merge-sweep.md) (po angielsku) | [ile czasu, energii i pieniędzy oszczędza](case-studies/leonida-oszczednosci.pl.md).
 
 ## Kod pisany ręcznie (studia 2020–2024)
 
