@@ -2,7 +2,7 @@
 
 # Maciej Szulia
 
-**Mid-level Full-Stack Developer & AI Engineer**
+**Information systems engenieer**
 
 Agentic engineering: requirements, agent orchestration, acceptance on tests.<br>
 Production web systems & APIs. Developer tools and controlled languages for AI agents.<br>
