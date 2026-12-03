@@ -25,6 +25,10 @@ Systemy webowe i API w produkcji. Narzędzia dla programistów i języki kontrol
 
 2 sesje agentów pracują jako para: pierwsza planuje i ocenia, druga mierzy i pisze kod.
 
+Dwaj agenci Hermes na lokalnym modelu Qwen w tmuxie: agroharness planuje i sprawdza, agroworker wykonuje 1 zadanie naraz.
+
+<p align="center"><img src="assets/local-agents-tmux.png" alt="Terminal z 2 panelami Hermes Agent: u góry agroharness, u dołu agroworker, oba na lokalnym modelu Qwen." width="620"></p>
+
 ## W produkcji
 
 - **[agrocamping.eu](https://www.agrocamping.eu/)**: serwis rezerwacyjny w 3 językach z własnym API i płatnościami. Działający obiekt noclegowy przyjmuje tu rezerwacje. [Jak to działa](case-studies/agrocamping-website.md)

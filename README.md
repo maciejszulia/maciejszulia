@@ -26,6 +26,10 @@ English | [Polski](README.pl.md)
 
 Two agent sessions work as a pair: one plans and reviews, the other measures and writes code.
 
+Two Hermes agents on a local Qwen model in tmux: agroharness plans and checks, agroworker does one task at a time.
+
+<p align="center"><img src="assets/local-agents-tmux.png" alt="Terminal with two Hermes Agent panes: agroharness on top, agroworker below, both on a local Qwen model." width="620"></p>
+
 ## In production
 
 - **[agrocamping.eu](https://www.agrocamping.eu/)**: a booking website in 3 languages with its own API and payments. A working accommodation business takes its bookings here. [How it works](case-studies/agrocamping-website.md)
