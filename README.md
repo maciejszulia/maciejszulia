@@ -17,12 +17,6 @@ English | [Polski](README.pl.md)
 
 ## How I work
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/how-i-work-dark.svg">
-    <img src="assets/how-i-work-light.svg" alt="Diagram. Top row, left to right: requirements, lead session, second session, tests, production. Under the first four stages stand four public tools: PK and CE, claude-code-skills, tractatus-skills, pullrequest-sandbox." width="830">
-  </picture>
-</p>
 
 Two agent sessions work as a pair: one plans and reviews, the other measures and writes code.
 
