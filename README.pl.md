@@ -16,18 +16,7 @@ Systemy webowe i API w produkcji. Narzędzia dla programistów i języki kontrol
 
 ## Jak pracuję
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/how-i-work-dark.pl.svg">
-    <img src="assets/how-i-work-light.pl.svg" alt="Diagram. Górny wiersz od lewej: wymagania, sesja lidera, druga sesja, testy, produkcja. Pod 4 pierwszymi etapami stoją 4 publiczne narzędzia: PK i CE, claude-code-skills, tractatus-skills, pullrequest-sandbox." width="830">
-  </picture>
-</p>
-
 2 sesje agentów pracują jako para: pierwsza planuje i ocenia, druga mierzy i pisze kod.
-
-Dwaj agenci Hermes na lokalnym modelu Qwen w tmuxie: agroharness planuje i sprawdza, agroworker wykonuje 1 zadanie naraz.
-
-<p align="center"><img src="assets/local-agents-tmux.png" alt="Terminal z 2 panelami Hermes Agent: u góry agroharness, u dołu agroworker, oba na lokalnym modelu Qwen." width="620"></p>
 
 ## W produkcji
 

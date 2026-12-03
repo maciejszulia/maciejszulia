@@ -2,7 +2,7 @@
 
 # Maciej Szulia
 
-**Information systems engenieer**
+**Information systems engineer**
 
 Agentic engineering: requirements, agent orchestration, acceptance on tests.<br>
 Production web systems & APIs. Developer tools and controlled languages for AI agents.<br>
@@ -19,10 +19,6 @@ English | [Polski](README.pl.md)
 
 
 Two agent sessions work as a pair: one plans and reviews, the other measures and writes code.
-
-Two Hermes agents on a local Qwen model in tmux: agroharness plans and checks, agroworker does one task at a time.
-
-<p align="center"><img src="assets/local-agents-tmux.png" alt="Terminal with two Hermes Agent panes: agroharness on top, agroworker below, both on a local Qwen model." width="620"></p>
 
 ## In production
 
